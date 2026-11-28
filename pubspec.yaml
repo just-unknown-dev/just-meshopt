@@ -1,0 +1,30 @@
+name: just_meshopt
+description: "meshoptimizer v1.3 for Dart: chains of LODs of a triangle mesh in one call (each level indexing the original vertices, so skinned meshes keep their skeleton), and index buffers reordered for the GPU, compiled from source by a native build hook."
+version: 0.1.0
+publish_to: none
+
+topics:
+  - 3d
+  - mesh
+  - ffi
+  - native-assets
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  code_assets: ">=1.2.0 <3.0.0"
+  ffi: ^2.1.0
+  hooks: ^2.0.0
+  native_toolchain_c: ^0.19.3
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.26.0
+
+# This package's own tests need the library. An app that uses it says the
+# same in its pubspec; without it nothing is compiled (see hook/build.dart).
+hooks:
+  user_defines:
+    just_meshopt:
+      build: true
