@@ -6,7 +6,7 @@ repository: https://github.com/just-unknown-dev/just-meshopt
 issue_tracker: https://github.com/just-unknown-dev/just-meshopt/issues
 
 topics:
-  - 3d
+  - graphics
   - mesh
   - ffi
   - native-assets
