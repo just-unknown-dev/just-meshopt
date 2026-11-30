@@ -1,7 +1,9 @@
 name: just_meshopt
 description: "meshoptimizer v1.3 for Dart: chains of LODs of a triangle mesh in one call (each level indexing the original vertices, so skinned meshes keep their skeleton), and index buffers reordered for the GPU, compiled from source by a native build hook."
 version: 0.1.0
-publish_to: none
+homepage: https://github.com/just-unknown-dev/just-meshopt
+repository: https://github.com/just-unknown-dev/just-meshopt
+issue_tracker: https://github.com/just-unknown-dev/just-meshopt/issues
 
 topics:
   - 3d
